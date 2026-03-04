@@ -1,0 +1,21 @@
+.login-container,
+.dashboard-container,
+.symptom-check-container,
+.results-container,
+.history-container,
+.profile-container {
+  min-height: calc(100vh - 70px);
+  padding: 2rem;
+  max-width: 1200px;
+  margin: 0 auto;
+}
+
+.login-container h1,
+.dashboard-container h1,
+.symptom-check-container h1,
+.results-container h1,
+.history-container h1,
+.profile-container h1 {
+  color: var(--primary-color);
+  margin-bottom: 1rem;
+}

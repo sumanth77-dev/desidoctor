@@ -1,0 +1,31 @@
+.symptom-form,
+.severity-selector,
+.risk-card,
+.health-chart,
+.food-recommendations,
+.emergency-alert {
+  background-color: white;
+  border-radius: 0.5rem;
+  padding: 1.5rem;
+  margin-bottom: 1.5rem;
+  box-shadow: 0 1px 3px rgba(0, 0, 0, 0.1);
+}
+
+.symptom-form h2,
+.severity-selector h3,
+.risk-card h3,
+.health-chart h3,
+.food-recommendations h3,
+.emergency-alert h3 {
+  color: var(--primary-color);
+  margin-bottom: 1rem;
+}
+
+.emergency-alert {
+  background-color: #fee2e2;
+  border-left: 4px solid var(--danger-color);
+}
+
+.emergency-alert h3 {
+  color: var(--danger-color);
+}
